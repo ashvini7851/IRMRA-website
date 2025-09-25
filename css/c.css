@@ -1,0 +1,638 @@
+.top{
+    height: 70px;
+    width: 100%;
+    background-color: #0b2239;
+    color: #fff;
+    padding-left: 10%;
+    padding-top: 20px;  
+}
+.topside i{
+    padding-left: 30px;
+}
+.down{
+    height: 150px;
+    width: 100%;
+    background-color:#EDF2F6;
+    text-align:center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom:10px;
+    color: darkgreen;
+    
+    
+}
+.down img{
+    height: 160px;
+    width: 110%;
+    padding-top: -4px;
+    padding-left: 120px;
+    padding-bottom: 40px;
+}
+.that img{
+    height: 130px;
+    width: 36%;
+    display: inline;
+    padding-left: 1px;
+    padding-top: 15px;
+  
+}
+.down p{
+    color: grey;
+    text-align: center;
+}
+.why{
+    height: 70px;
+    width: 100%;
+    background-color: #ffa637;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.oo li{
+    height:60px;
+    width: 10%;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    display: inline;
+    padding-left:60px;
+    color: #0b2239;
+    
+    
+}
+.done{
+    height: 550px;
+    width: 17%;
+    background-color: black;
+    margin-left:1px;
+    float: left;
+    margin-left:10px;
+}
+.vid{
+    margin-left: 190px;
+}
+.done img{
+    height: 500px;
+    width: 500%;
+    background-color: #ffa637;
+    margin-left: 2px; 
+    float: left; 
+}
+.private{
+    height: 550px;
+    width: 83%;
+    background-color:black;
+    margin-left: 250px;
+    padding-right: 10px;
+}
+.private img{
+    height: 500px;
+    width: 700%;
+    float:left;
+    padding-left: 970px;
+    padding-right: 66px;
+    
+}
+.normal{
+    height: 40px;
+    background-color:#ffa637; 
+    border-radius: 22px;
+}
+.banner{
+    height:40px;
+    background-color: green;
+    border-radius: 20px 10px;
+    padding: 4px 43px;
+}
+.new{
+    height: 1000px;
+    background-image: url('/photos/10.jpg');
+    background-size: cover;
+}
+
+.first{
+    height: 152px;
+    background-color: white;
+    padding-top: 10px;
+    margin-top: 50px;
+    
+}
+.first img{
+    padding-left: -7px;
+    padding-top: 10px;
+    transition: -10px;
+}
+.first:hover{
+    background-color:#ffa637;
+    border-bottom: 3px solid darkgreen;
+}
+.first{
+    text-align: center;
+}
+
+.second{
+    height: 178px;
+    background-color: white;
+    /* padding-left: 0px; */
+    margin-top: 72px;
+    margin-left: 548px;   
+}
+.last second img{
+    padding-left: -6px;
+}
+.second:hover{
+    background-color:#ffa637;
+    border-bottom: 3px solid darkgreen;
+}
+.old{
+    height: 500px;
+    width: 100%;
+    background-color: white;
+    margin-top: 30px;
+}
+.old img{
+    margin-top: 60px;
+    border: 10px solid ;
+    border-color: whitesmoke;
+}
+.content h1{
+    color: #0b2239;
+    font-size: 50px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.content p{
+    color: #0b2239;
+    padding-left: 15px;
+    padding-top: 1px;
+}
+h6{
+    color: #0b2239;
+    padding-left: 15px;
+}
+.click{
+    height: 45px;
+    width: 30%;
+    border-color: green;
+    background-color:green;
+    color: white;
+    border: solid;
+    padding-left: 10px;
+}
+.click:hover{
+    background-color: #0b2239;
+}
+.index{
+    height: 944px;
+    width: 100%;
+    background-color:#edf2f6;
+    padding-top: 20px;
+   
+
+}
+.index img{
+    height: 290px;
+    width: 100%;
+    /*background-color:whitesmoke;*/
+    padding-top: 10px;
+    float: left;
+    margin-left: 20px;
+    
+    
+}
+.index img:hover{
+    position: relative;
+    top: -20px;
+    
+}
+.h4{
+    color: #0b2239;
+    text-align: center;
+    
+      
+}
+.over{
+    height: 460px;
+    width: 100%;
+    background-color:white;
+    border-bottom: darkgreen;
+    padding-left: 10px;
+}
+.over img{
+    width: 80%;
+    margin-top: 20px;
+    margin-left: 40px;
+    height: 290px;
+    
+}
+.over p{
+ font-size:15px;
+}
+.over h4{
+    
+    text-align:center;
+    font-size: 30px;
+}
+.box{
+    height: 440px;
+    width: 100%;
+    background-color: white;
+}
+.box h4{
+    text-align: center;
+}
+.box img{
+
+    width: 80%;
+    margin-top: 20px;
+    margin-left: 41px;
+    margin-top: 20px;
+}
+.box img:hover{
+    height: 350px;
+    width: 100%;
+    margin-left: 20px;
+    background-color:white;
+    padding-top: 20px; 
+    position: relative;
+    top: -20px;
+    padding-left: 10px;     
+}
+.k{
+    height: 440px;
+    width: 100%;
+    background-color: white;
+}
+.k h4{
+    text-align: center;
+}
+.k p{
+    padding-left: 30px;
+}
+.k img{
+    width: 80%;
+    margin-left: 40px;
+    margin-top: 20px;
+    
+  
+}
+.k img:hover{
+    height: 350px;
+    width: 100%;
+    margin-left: 20px;
+   
+    padding-top: 20px;
+    position: relative;
+    top:-20px;
+    padding-left: 10px;
+  
+}
+.survice{
+    background-color: white;
+    height:440px;
+    width: 100%;
+    margin-top: 10px;
+    margin-left: 236px;
+}
+.survice h4{
+    text-align: center;
+}
+.survice p{
+    padding-left: 10px;
+}
+.survice img{
+    position: relative;
+    height: 290px;
+    width: 80%;
+    margin-left: 40px;
+    margin-top: 20px;
+    background-color: white;
+    
+}
+.service img:hover{
+    position: relative;
+    top: -20px;
+}
+
+.final{
+    height: 500px;
+    width: 100%;
+    background-color: white;
+}
+.h2{
+    padding-left: 50%;
+}
+.grow{
+    height: 440px;
+    width: 100%;
+    background-color: white;
+    padding-left: 20px;
+    margin-left: 246px;
+    margin-top: 10px;
+    border-bottom: darkgreen -20px;
+}
+.grow h4{
+    text-align: center;
+}
+.grow p{
+    text-align: center;
+}
+.grow img{
+    height: 290px;
+    width: 80%;
+    position: relative;
+    margin-left: 29px;
+    margin-top: 20px;
+}
+.h4{
+    padding-left: 60px;
+}
+.carousel-item iframe{
+    width: 20%;
+    height: 290px;
+    margin-left: 20px;
+}
+.read{
+    padding-bottom: 60px;
+}
+.sliderr{
+    height: 600px;
+    background-color: whitesmoke;
+}
+.slider{
+    padding-top: 70px;
+    padding-left: 20px;
+}
+.slider h2{
+    text-align: center;
+    margin-top: -25px;
+    
+}
+.table{
+    width: 100%;
+    font-size: 16px;
+    overflow-y: scroll;
+    margin-top: 2px;
+    margin-left: -90px;
+    height: 331px;
+}
+.read h2{
+    padding-top: 50px;
+}
+.ashvini{
+    height: 400px;
+    background-image: url('/photos/newwww.jpg');
+    
+}
+.ashvini img{
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.one{
+    height: 200px;
+    width: 100%;
+    padding-left: 160px;
+    background-color:#edf2f6;
+}
+.one img{
+    margin-top: 30px;
+    height: 140px;
+    width: 15%;
+    margin-left: 35px;
+    
+}
+.tab{
+    height: 200px;
+    width: 100%;
+    background-color: white;
+    margin-top: 40px;
+    margin-left: 50px;
+}
+.sharma{
+    height: 200px;
+    width: 100%;
+    background-color: white;
+    margin-top: 40px;
+    margin-left:50px ;
+}
+.ashvini h3{
+    color: white;
+    padding-left: 603px;
+}
+.tab img{
+    padding-left: 30px;
+    padding-top: 30px;
+    border:  5px solid;
+    border-color:#ffa637;
+    
+}
+.tab p{
+    padding-left: 172px;
+}
+.tab h2{
+    text-align: center;
+    margin-left: 50px;
+    margin-top: -130px;
+}
+.sharma img{
+    padding-left: 30px;
+    padding-top: 30px;
+    border:  5px solid;
+    border-color: #ffa637;
+}
+.sharma h2{
+    text-align: center;
+    margin-left: 50px;
+    margin-top: -130px;
+
+}
+.sharma p{
+    padding-left: 165px;
+    padding-top: 7px;
+}
+.fine{
+    height: 750px;
+    width: 100%;
+    background-image: url('/photos/bbb.jpg');
+}
+.fine h5{
+    color: #EDF2F6;
+    padding-left: 85px;
+    padding-top: 35px;
+}
+.fine p{
+    font-size: 16px;
+    text-align: justify;
+    color: #EDF2F6;
+    padding-top: -20px;
+    padding-left: 86px;
+    
+}
+.shiv li{
+    color: white;
+    list-style: none;
+    padding-left: 20px;
+    margin-top: 24px;
+    
+}
+.sati li{
+    list-style: none;
+    margin-left: -73px;
+    color: white;
+    margin-top: -60px;
+    padding-top: 142px;
+    margin-bottom: -126px;
+
+}
+.dev li{
+    color: white;
+    list-style: none;
+}
+.dev h5{
+    padding-left: 400px;
+}
+.fine h6{
+    color:white;
+    padding-left: 87px;
+}
+.newsletter-form{
+    position: relative;
+    height: 100px;
+    width: 55px;
+    
+}
+.right li{
+       color: white;
+       list-style: none;
+       margin-top: 20px;
+}
+.right img{
+    height: 70px;
+    width: 60%;
+    padding-left: 50px;
+    
+}
+.place{
+    height: 50px;
+    width: 80%;
+    background-color: #0b2239;
+    border: 3px;
+    border-color: blue;
+    margin-left: 100px;
+    margin-top: 10px;
+}
+.priya{
+    height: 40px;
+    padding-top: 60px;
+    margin-top: 40px;
+    padding-left: 109px;
+    display: inline;
+}
+.priya i:hover{
+    background-color: white;
+
+}
+.priya i{
+    
+    color: #0b2239;
+    padding-top: 12px;
+    padding-left: 11px;
+    height: 40px;
+    width: 40px;
+    background-color: #ffa637;
+    border: solid;
+    border-radius: 50px;
+    margin-top: 40px;
+    margin-left: 3p;
+}
+.story img{
+    margin-left: 174px;
+    margin-top: 136px;
+}
+.story h4{
+    width: 40%;
+    height: 50px;
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    margin-left: 246px;
+    margin-top: -72px;
+    
+}
+.story p{
+    font-size: 16px;
+    padding-left: 228px;
+    margin-top: -24px;
+    margin-left: 10px;
+    
+    
+}
+.kahani{
+    height: 150px;
+    width: 30%;
+    background-color:#0b2239;
+    padding-bottom: 40px;
+    margin-top: -112px;
+    
+}
+.kahani h6{
+    color: white;
+    padding-left: 30px;
+
+}
+.kahani img{
+    margin-left: 10px;
+    margin-top: px;
+
+}
+.nothing img{
+    margin-top: 97px;
+    margin-left: 40px;
+}
+.nothing h5{
+    color: white;
+    padding-left: 105px;
+    margin-top: -110px;
+}
+.nothing p{
+    padding-left: 83px;
+    margin-left:19px;
+    margin-right:-26px;
+}
+.something img{
+        height: 50px;
+        width:29%;
+        margin-top: 184px;
+        margin-left: -213px;
+        
+}
+.something h5{
+    padding-right: 50px;
+    margin-top: -112px;
+    margin-left: -198px;
+}
+.something p{
+    padding-right:220px ;
+    margin-top:-112;
+    margin-left: -193px;
+}
+.text-center p{
+    width: 352%;
+    margin-left: -1000px;
+    margin-top: 129px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+

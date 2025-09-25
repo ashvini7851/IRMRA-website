@@ -1,0 +1,13 @@
+.team{
+    height: 70px;
+    width: 100%;
+    background-color: #0b2239;
+    color: white;
+    
+}
+.team i{
+    color: white;
+    padding-left: 20px;
+    padding-top: 20px;
+    
+}

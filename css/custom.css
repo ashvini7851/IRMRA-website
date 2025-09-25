@@ -1,0 +1,40 @@
+.topbar{
+    height: 50px;
+    width: 100%;
+    background-color:#0b2239;
+    color: #fff;
+    padding-top: 10px;
+}
+.topbar i{
+    color: #fff;
+    padding-left: 10px;
+}
+.logo{
+    height: 150px;
+    position: relative;
+}
+.logo:hover{
+    
+    position: relative;
+    top: -20px;
+}
+.partners img{
+    height: 60px;
+    width: 30%;
+    display: inline;
+    padding-top: 15px;
+    float: left;
+
+}
+.press li{
+    list-style: none;
+}
+.carousel-item img{
+    height: 500px;
+    width: 32%;
+    margin-left: 5px;
+}
+.carousel-item iframe{
+    width: 31%;
+    height: 400px;
+}

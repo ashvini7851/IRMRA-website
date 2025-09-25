@@ -1,0 +1,161 @@
+﻿var DefaultSize = "";
+var ScaleMode = "";
+var HighContrast = false;
+var NegativeContrast = false;
+var LightBackground = false;
+var ReadableFont = false;
+$(document).ready(function () {
+    setCookie("GreyScale", "ColourMode", 1)
+    ScaleMode = "ColourMode";
+    setCookie("TextDecoration", "", 1)
+    var currentSizeinpx = window.getComputedStyle(document.body, null).getPropertyValue('font-size');
+    DefaultSize = parseFloat(currentSizeinpx.replace("px", ""));
+    setCookie("DefaultSize", DefaultSize, 1)
+    var scroll_start = 0;
+    var startchange = $('#startchange');
+    var offset = startchange.offset();
+    if (startchange.length) {
+        $(document).scroll(function () {
+            scroll_start = $(this).scrollTop();
+            if (scroll_start > offset.top) {
+                $(".navbar-default").css('background-color', '#c1292e');
+            } else {
+                $('.navbar-default').css('background-color', 'transparent');
+            }
+        });
+    }
+});
+
+function ZoomOutFontSize(element) {
+    var DefaultFontSize = DefaultSize  //getCookie("DefaultSize");
+    var currentSizeinpx = window.getComputedStyle(element, null).getPropertyValue('font-size');
+    var currentSize = parseFloat(currentSizeinpx.replace("px", ""));
+    if (currentSize > DefaultFontSize) {
+        currentSize = parseFloat(currentSizeinpx.replace("px", ""));
+        element.style.fontSize = (currentSize - 2) + "px";
+        for (var i = 0; i < element.children.length; i++) {
+            ZoomOutFontSize(element.children[i]);
+        }
+    }
+    else {     
+        console.log('orignal size');
+    }
+}
+
+
+function ZoomInFontSize(element) {
+    var currentSize = window.getComputedStyle(element, null).getPropertyValue('font-size');
+    if (currentSize) {
+        currentSize = parseFloat(currentSize.replace("px", ""));
+        element.style.fontSize = (currentSize + 2) + "px";
+        for (var i = 0; i < element.children.length; i++) {
+            ZoomInFontSize(element.children[i]);
+        }
+    }
+}
+function GreyScale() {
+    if (ScaleMode == "ColourMode") {
+        setCookie("GreyScale", "GreyMode", 1)
+        ScaleMode = "GreyMode";
+        $('body').addClass('pojo-a11y-grayscale')
+    }
+    else {
+        setCookie("GreyScale", "ColourMode", 1)
+        ScaleMode = "ColourMode";
+        $('body').removeClass('pojo-a11y-grayscale')
+    }
+
+}
+
+function LinksUnderline() {
+    var TextDecoration = getCookie("TextDecoration")
+    if (TextDecoration == "" || TextDecoration == undefined || TextDecoration == null) {
+
+        Array.from(document.getElementsByTagName('a'))
+         .forEach(el => el.style.textDecoration = "underline");
+        setCookie("TextDecoration", "Underline", 1)
+    }
+    else {
+        Array.from(document.getElementsByTagName('a'))
+       .forEach(el => el.style.textDecoration = "");
+        setCookie("TextDecoration", "", 1)
+    }
+}
+
+
+function changeFont(element) {
+    var Font = ReadableFont 
+    if (Font == false) {
+        $('body').addClass('pojo-a11y-readable-font')
+        ReadableFont =true
+    }
+    else {
+        $('body').removeClass('pojo-a11y-readable-font')
+        ReadableFont =false
+    }
+}
+
+
+
+function High_Contrastfn() {
+    var High_Contrast = HighContrast
+    if (HighContrast == false) {
+        $('body').addClass('pojo-a11y-high-contrast')
+        HighContrast = true;
+    }
+    else {
+        $('body').removeClass('pojo-a11y-high-contrast')
+        HighContrast = false;
+    }
+}
+
+function Negative_Contrastfn() {
+    var Negative_Contrast = NegativeContrast
+    if (NegativeContrast == false) {
+        $('body').addClass('pojo-a11y-negative-contrast')
+        NegativeContrast = true;
+    }
+    else {
+        $('body').removeClass('pojo-a11y-negative-contrast')
+        NegativeContrast = false;
+    }
+}
+
+
+function LightBackgroundfn() {
+    var Light_Background = LightBackground
+    if (LightBackground == false) {
+        $('body').addClass('pojo-a11y-light-background')
+        LightBackground = true;
+    }
+    else {
+        $('body').removeClass('pojo-a11y-light-background')
+        LightBackground = false;
+    }
+}
+
+function setCookie(name, value, days) {
+    var expires = "";
+    if (days) {
+        var date = new Date();
+        date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+        expires = "; expires=" + date.toUTCString();
+    }
+    document.cookie = name + "=" + (value || "") + expires + "; path=/";
+}
+function getCookie(name) {
+    var nameEQ = name + "=";
+    var ca = document.cookie.split(';');
+    for (var i = 0; i < ca.length; i++) {
+        var c = ca[i];
+        while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+        if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+    }
+    return null;
+}
+function eraseCookie(name) {
+    document.cookie = name + '=; Path=/; Expires=Thu, 01 Jan 1970 00:00:01 GMT;';
+}
+
+
+
