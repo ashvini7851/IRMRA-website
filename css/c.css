@@ -620,7 +620,10 @@ h6{
     margin-left: -1000px;
     margin-top: 129px;
 }
+.text {
+height: 50px; width: 80%; background-color: #0b2239; border: 3px; border-color: blue; margin-left: 100px; margin-top: 10px; color: white;
 
+}
 
 
 
